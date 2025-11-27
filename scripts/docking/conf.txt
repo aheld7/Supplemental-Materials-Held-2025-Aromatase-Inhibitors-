@@ -1,0 +1,13 @@
+receptor = 3s79_new.pdbqt
+
+center_x = 85.919
+center_y = 50.603
+center_z = 47.323
+
+
+size_x = 15.654
+size_y = 17.782
+size_z = 18.848
+
+exhaustiveness = 64
+num_modes = 20

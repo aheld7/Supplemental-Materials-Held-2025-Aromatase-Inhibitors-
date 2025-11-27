@@ -1,0 +1,8 @@
+set term png font '/usr/share/fonts/liberation/LiberationSans-Regular.ttf, 14'
+
+set output "MMPBSA.png
+set title "Free Energy Plot"
+set xlabel "Time (ns)"
+set ylabel "Free Energy (kcal/mol)"
+set nokey
+plot 'new_mmgbsa__seed1.dat' w l lw 3

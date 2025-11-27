@@ -1,0 +1,16 @@
+set term png font '/usr/share/fonts/liberation/LiberationSans-Regular.ttf, 7'
+
+set output "DECOMP.png
+set title "DECOMP Plot"
+set key bottom left
+set style histogram clustered
+set xtics rotate by -90 
+unset title 
+set xlabel "Residue"
+set ylabel "Decomp value"
+set xrange [0:500]
+set boxwidth 1
+set style fill solid
+set term png 
+plot "new3_FINAL_DECOMP_MMPBSA.dat"using 2:xtic(4) title "Ligand" with histograms lc 4, \
+     "" using 3 title "Ligand" with histograms lc 5, \

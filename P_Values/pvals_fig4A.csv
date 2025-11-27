@@ -1,0 +1,11 @@
+FG Pair,P Value
+F + CH3,0.313
+F + Cl,0.254
+F + other (p),0.207
+F + other (np),0.070
+CH3 + Cl,0.831
+CH3 + other (p),0.083
+CH3 + other (np),0.282
+Cl + other (p),0.091
+Cl + other (np),0.379
+other (p) + other (np),0.106

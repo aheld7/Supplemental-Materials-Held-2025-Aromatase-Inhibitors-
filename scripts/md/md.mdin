@@ -1,0 +1,9 @@
+Explicit solvent molecular dynamics constant pressure 250 ns MD
+ &cntrl
+   imin=0, irest=1, ntx=5, 
+   ntpr=50000, ntwx=50000, ntwr=50000, nstlim=125000000, 
+   dt=0.002, ntt=3, tempi=310, 
+   temp0=310, gamma_ln=1.0, ig=-1, 
+   ntp=1, ntc=2, ntf=2, cut=9, 
+   ntb=2, iwrap=1, ioutfm=1, 
+/ 

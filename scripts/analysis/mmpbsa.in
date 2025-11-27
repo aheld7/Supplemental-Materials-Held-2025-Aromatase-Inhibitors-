@@ -1,0 +1,12 @@
+MMPBSA.py input file
+&general
+ startframe=1, endframe=999999999, interval=1,
+ keep_files=0, netcdf=1,
+ full_traj=1, strip_mask=:WAT:Cl-:Na+,
+/
+&gb
+ igb=2,
+/
+&decomp
+ idecomp=1,
+/

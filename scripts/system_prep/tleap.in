@@ -1,0 +1,21 @@
+#leaping forever and ever 
+source leaprc.protein.ff14SB
+source leaprc.water.tip3p
+#source leaprc.GLYCAM_06j-1i
+source leaprc.gaff
+loadamberparams frcmod.ions1lm_126_tip3p
+HEM=loadmol2 HEM.mol2
+CYM=loadmol2 CYM.mol2
+loadamberparams IC6.frcmod
+ASD=loadmol2 Ligand.mol2
+loadamberparams Ligand.frcmod
+arom=loadpdb 3s79_new.pdb
+com= combine {arom ASD}
+bond com.437.SG com.497.FE
+bond com.437.N com.436.C
+bond com.437.C com.438.N
+addIons com Cl- 0
+addIons com Na+ 0
+solvateOct com TIP3PBOX 11.0
+saveamberparm com Ligand.prmtop Ligand.inpcrd
+quit

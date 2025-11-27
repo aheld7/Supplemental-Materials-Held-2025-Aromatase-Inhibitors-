@@ -1,0 +1,23 @@
+trajin Ligand_md001.nc
+trajin Ligand_md002.nc
+trajin Ligand_md003.nc
+trajin Ligand_md004.nc
+
+autoimage
+
+rmsd all :1-454 out rmsd_all.dat
+rmsd protein :1-453@CA out rmsd_protein.dat
+
+hbond :1-454 out nhb.dat avgout avghb.dat
+
+rms :1-454@CA
+atomicfluct :1-454 out substrate-atoms.dat byres
+
+distance :174@CA :439@CA out Dist_Gln174_Glu439.dat
+distance :180@CA :433@CA out Dist_Trp180_Leu433.dat
+distance :181@CA :433@CA out Dist_Gln181_Leu433.dat
+distance :174@CA :265@CA out Dist_Gln174_Asp265.dat
+distance :263@CA :330@CA out Dist_Ala263_Met330.dat
+distance :262@CA :330@CA out Dist_Met330_Ala262.dat
+
+trajout Ligand_imaged_solv.nc netcdf
